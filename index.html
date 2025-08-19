@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reza Wedding</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- simplyCountdown -->
+    <link rel="stylesheet" href="countdown/default.css">
+    <script type="module" src="countdown/simplyCountdown.js"></script>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress"></div>
+
+    <section id="hero"
+        class="hero w-100 h-100 p-3 mx-auto text-center d-flex justify-content-center align-items-center text-white">
+        <main>
+            <h4>Kepada <span>Bapak/Ibu/Saudara/i, </span></h4>
+            <h1>M. Reza & Kim Minju</h1>
+            <p>Akan Melangsungkan Resepsi Pernikahan Dalam:</p>
+            <div class="simply-countdown"></div>
+            <a href="#home" class="btn btn-lg mt-4" onclick="enableScroll()">Lihat Undangan</a>
+        </main>
+    </section>
+
+    <nav class="navbar navbar-expand-md bg-transparent sticky-top mynavbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">Reza</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Reza</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <div class="navbar-nav ms-auto">
+                        <a class="nav-link" href="#home">Home</a>
+                        <a class="nav-link" href="#info">Info</a>
+                        <a class="nav-link" href="#story">Story</a>
+                        <a class="nav-link" href="#rsvp">RSVP</a>
+                        <a class="nav-link" href="#gifts">Gifts</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="home fade-in">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <h2 class="text-heading-1">Acara Pernikahan</h2>
+                    <h3 class="text-heading-2">DiSelenggarakan pada 30 September 2025 di Palopo, Sulawesi Selatan.</h3>
+                    <p class="text-body-lg">Oleh Karena itu, dengan segala hormat, kami bermaksud untuk mengundang Bapak/Ibu,Saudara/i,
+                        untuk hadir pada acara pernikahan kami.</p>
+                </div>
+            </div>
+            <div class="row couple align-items-center">
+                <div class="col-lg-6">
+                    <div class="row align-items-center h-100">
+                        <div class="col-8 text-end">
+                            <h3>Reza</h3>
+                            <p>Lahir di Palopo pada 16 September 2004, sedang Menempuh Pendidikan S1 di Universitas Andi
+                                Djemma Palopo.</p>
+                            <p>Putra dari Bpk. B <br> dan <br> Ibu F</p>
+                        </div>
+                        <div class="col-4 d-flex justify-content-center align-items-center">
+                            <img src="img/reza.png" alt="Reza" class="img-responsive rounded-circle">
+                        </div>
+                    </div>
+                </div>
+                <span class="heart"><i class="bi bi-arrow-through-heart-fill"></i></span>
+                <div class="col-lg-6">
+                    <div class="row align-items-center h-100">
+                        <div class="col-4 d-flex justify-content-center align-items-center">
+                            <img src="img/kim_minju.jpg" alt="Kim Minju" class="img-responsive rounded-circle">
+                        </div>
+                        <div class="col-8">
+                            <h3>Kim Minju</h3>
+                            <p>Lahir di Korea Selatan pada 11 Februari 2001 adalah seorang aktris dan mantan penyanyi
+                                Korea
+                                Selatan.</p>
+                            <p>Putri dari Bpk. J <br> dan <br> Ibu M</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="info" class="info fade-in">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-10 text-center">
+                    <h2 class="text-heading-1">Informasi Acara</h2>
+                    <p class="alamat">Alamat: Gedung Saodenrae Convention Center (SCC) <br> Jl. Jenderal Ahmad Yani Kec.
+                        Wara Utara, Kota Palopo</p>
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3984.370345200504!2d120.1947404!3d-2.9945258!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2d915f089fe08ea9%3A0x5a4094f5043cc418!2sGedung%20Saodenrae%20Convention%20Center%20(SCC)!5e0!3m2!1sid!2sid!4v1754748625804!5m2!1sid!2sid"
+                        width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    <a href="https://maps.app.goo.gl/qeHcJ3mCiTJ64nNS7" target="_blank"
+                        class="btn btn-light btn-sm my-3">Klik
+                        untuk
+                        membuka peta</a>
+                    <p class="description">Diharapkan untuk tidak salah alamat dan tanggal. Manakala tiba di tujuan
+                        namun tidak ada tanda-tanda sedang dilangsungkan pernikahan, boleh jadi Anda salah jadwal, atau
+                        salah tempat.</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-5 col-10">
+                    <div class="card text-center text-bg-light mb-5">
+                        <div class="card-header">
+                            Akad Nikah
+                        </div>
+                        <div class="card-body">
+                            <div class="row justify-content-center">
+                                <div class="col-md-6">
+                                    <i class="bi bi-clock-history d-block"></i>
+                                    <span>08.00 - 10.00</span>
+                                </div>
+                                <div class="col-md-6">
+                                    <i class="bi bi-calendar4-event d-block"></i>
+                                    <span>Selasa, 30 September 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            Saat acara akad diharapkan untuk kondusif menjaga kekhidmatan dan kekhusyuan seluruh
+                            prosesi.
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5 col-10">
+                    <div class="card text-center text-bg-light">
+                        <div class="card-header">
+                            Resepsi
+                        </div>
+                        <div class="card-body">
+                            <div class="row justify-content-center">
+                                <div class="col-md-6">
+                                    <i class="bi bi-clock-history d-block"></i>
+                                    <span>11.00 - Selesai</span>
+                                </div>
+                                <div class="col-md-6">
+                                    <i class="bi bi-calendar4-event d-block"></i>
+                                    <span>Selasa, 30 September 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            Saat acara akad diharapkan untuk kondusif menjaga kekhidmatan dan kekhusyuan seluruh
+                            prosesi.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="story fade-in">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-10 text-center">
+                    <span class="text-caption">Bagaimana Cinta Kami Bersemi</span>
+                    <h2 class="text-heading-1">Cerita Kami</h2>
+                    <p class="text-body-lg">Perjalanan Kami Bertemu, Memulai Hubungan Serius dan Bertunangan.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <ul class="timeline">
+                        <li>
+                            <div class="timeline-image" style="background-image: url(img/univ.jpeg);"></div>
+                            <div class="timeline-panel">
+                                <div class="timeline-heading">
+                                    <h3>Pertama Bertemu</h3>
+                                    <span>27 Januari 2025</span>
+                                </div>
+                                <div class="timeline-body">
+                                    <p>Kami Pertama Kali Bertemu pada Tanggal 27 Januari 2025 di Sebuah Ruangan Kampus.
+                                    </p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="timeline-inverted">
+                            <div class="timeline-image" style="background-image: url(img/cafe.jpeg);"></div>
+                            <div class="timeline-panel">
+                                <div class="timeline-heading">
+                                    <h3>Mulai Serius</h3>
+                                    <span>03 Juni 2025</span>
+                                </div>
+                                <div class="timeline-body">
+                                    <p>Kami Memulai Hubungan Serius pada 03 Juni 2025 di Sebuah Tempat Makan dengan
+                                        Menyatakan Perasaan Masing-Masing.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="timeline-image" style="background-image: url(img/tunangan.jpeg);"></div>
+                            <div class="timeline-panel">
+                                <div class="timeline-heading">
+                                    <h3>Tunangan</h3>
+                                    <span>11 Agustus 2025</span>
+                                </div>
+                                <div class="timeline-body">
+                                    <p>Kami menetapkan untuk melangkah lebih jauh dengan bertunangan pada 11 Agustus
+                                        2025.</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section id="rsvp" class="rsvp fade-in">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-10 text-center">
+                    <h2 class="text-heading-1">Konfirmasi Kehadiran</h2>
+                    <p class="text-body-lg">Isi Form Di Bawah Ini Untuk Melakukan Konfirmasi Kehadiran.</p>
+                </div>
+            </div>
+            <form class="row row-cols-md-auto g-3 align-items-center justify-content-center" method="POST"
+                action="https://script.google.com/macros/s/AKfycbxNJpbyJz-tLHk8F5szIdLQJclBhf28HMyEKvWsZMstCFJRUDbeGbtW2W5vct4SosFJ/exec"
+                id="my-form">
+                <div class="col-12">
+                    <div class="mb-3">
+                        <label for="nama" class="form-label">Nama</label>
+                        <input type="text" class="form-control" id="nama" name="nama">
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="mb-3">
+                        <label for="jumlah" class="form-label">Jumlah</label>
+                        <input type="number" class="form-control" id="jumlah" name="jumlah" min="1" max="5" length="1"
+                            value="1">
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="mb-3">
+                        <label for="status" class="form-label">Konfirmasi</label>
+                        <select name="status" id="status" class="form-select">
+                            <option selected>Pilih Salah Satu</option>
+                            <option value="Hadir">Hadir</option>
+                            <option value="Tidak Hadir">Tidak Hadir</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-12" style="margin-top: 35px;">
+                    <button class="btn btn-primary">Kirim</button>
+                </div>
+            </form>
+
+            <div class="row justify-content-center mt-5">
+                <div class="col-md-6">
+                    <div id="disqus_thread"></div>
+                    <script>
+                        /**
+                        *  RECOMMENDED CONFIGURATION VARIABLES: EDIT AND UNCOMMENT THE SECTION BELOW TO INSERT DYNAMIC VALUES FROM YOUR PLATFORM OR CMS.
+                        *  LEARN WHY DEFINING THESE VARIABLES IS IMPORTANT: https://disqus.com/admin/universalcode/#configuration-variables    */
+                        /*
+                        var disqus_config = function () {
+                        this.page.url = PAGE_URL;  // Replace PAGE_URL with your page's canonical URL variable
+                        this.page.identifier = PAGE_IDENTIFIER; // Replace PAGE_IDENTIFIER with your page's unique identifier variable
+                        };
+                        */
+                        (function () { // DON'T EDIT BELOW THIS LINE
+                            var d = document, s = d.createElement('script');
+                            s.src = 'https://pernikahan-17.disqus.com/embed.js';;
+                            s.setAttribute('data-timestamp', +new Date());
+                            (d.head || d.body).appendChild(s);
+                        })();
+                    </script>
+                    <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments
+                            powered by
+                            Disqus.</a></noscript>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gifts" class="gifts fade-in">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-10 text-center">
+                    <span class="text-caption">Ungkapan Tanda Kasih</span>
+                    <h2 class="text-heading-1">Kirim Hadiah</h2>
+                    <p class="text-body-lg">Berapapun Hadiah Yang Kalian Berikan, Kami Sangat Berterima Kasih dan Senang Atas Kehadiran
+                        Kalian Di Acara Kami.</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card text-center">
+                        <div class="card-header">
+                            <h5 class="card-title">BCA</h5>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">123456789</p>
+                            <button class="btn btn-primary" onclick="copyToClipboard('123456789')">Copy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card text-center">
+                        <div class="card-header">
+                            <h5 class="card-title">Mandiri</h5>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">987654321</p>
+                            <button class="btn btn-primary" onclick="copyToClipboard('987654321')">Copy</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card text-center">
+                        <div class="card-header">
+                            <h5 class="card-title">Shopee Pay</h5>
+                        </div>
+                        <div class="card-body">
+                            <img src="img/QR.jpg" alt="Shopee Pay" class="img-thumbnail" width="150">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <small class="block">&copy;2025 Reza Wedding. All Rights Reserved.</small>
+                    <small class="block">Deisgn by <a href="https://instagram.com/mhreza_">@mhreza_</a>.</small>
+
+                    <ul>
+                        <li><a href="https://instagram.com/mhreza_"><i class="bi bi-instagram"></i></a></li>
+                        <li><a href="https://www.youtube.com/@Muh.Reza07"><i class="bi bi-youtube"></i></a></li>
+                        <li><a href="https://www.tiktok.com/@reza"><i class=" bi bi-tiktok"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="audio-container">
+        <audio id="song" autoplay loop>
+            <source src="audio/wave to earth love.mp3" type="audio/mp3">
+        </audio>
+
+        <div class="audio-icon-wrapper">
+            <i class="bi bi-disc"></i>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.5/dist/index.bundle.min.js"></script>
+
+    <script type="module">
+        import simplyCountdown from './countdown/simplyCountdown.js';
+
+        simplyCountdown('.simply-countdown', {
+            year: 2025, // Target year (required)
+            month: 9, // Target month [1-12] (required)
+            day: 30, // Target day [1-31] (required)
+            hours: 9, // Target hour [0-23], default: 0
+            words: { // Custom labels, with lambda for plurals
+                days: { root: 'hari', lambda: (root, n) => n > 1 ? root + '' : root },
+                hours: { root: 'jam', lambda: (root, n) => n > 1 ? root + '' : root },
+                minutes: { root: 'menit', lambda: (root, n) => n > 1 ? root + '' : root },
+                seconds: { root: 'detik', lambda: (root, n) => n > 1 ? root + '' : root }
+            },
+        });
+    </script>
+
+    <script>
+        const stickyTop = document.querySelector('.sticky-top');
+        const offcanvas = document.querySelector('.offcanvas');
+
+        offcanvas.addEventListener('show.bs.offcanvas', function () {
+            stickyTop.style.overflow = 'visible';
+        });
+
+        offcanvas.addEventListener('hidden.bs.offcanvas', function () {
+            stickyTop.style.overflow = 'hidden';
+        });
+    </script>
+
+    <script>
+        const rootElement = document.querySelector(":root");
+        const audioIconWrapper = document.querySelector('.audio-icon-wrapper');
+        const audioIcon = document.querySelector('.audio-icon-wrapper i');
+        const song = document.querySelector('#song');
+        let isPlaying = false;
+
+
+        function disableScroll() {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
+
+            window.onscroll = function () {
+                window.scrollTo(scrollTop, scrollLeft)
+            }
+            rootElement.style.scrollBehavior = 'auto';
+        }
+
+        function enableScroll() {
+            window.onscroll = function () {
+            }
+            rootElement.style.scrollBehavior = 'smooth';
+            // localStorage.setItem('opened', 'true');
+        }
+
+        audioIconWrapper.onclick = function () {
+            if (song.paused) {
+                song.play();
+                audioIcon.classList.add('bi-disc');
+                audioIcon.classList.remove('bi-pause-circle');
+            } else {
+                song.pause();
+                audioIcon.classList.remove('bi-disc');
+                audioIcon.classList.add('bi-pause-circle');
+            }
+        }
+
+        // if (!localStorage.getItem('opened')) {
+        //     disableScroll();
+        // }
+
+        disableScroll();
+    </script>
+
+    <script>
+        window.addEventListener("load", function () {
+            const form = document.getElementById('my-form');
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+                const data = new FormData(form);
+                const action = e.target.action;
+                fetch(action, {
+                    method: 'POST',
+                    body: data,
+                })
+                    .then(() => {
+                        alert("Konfirmasi Kehadiran Berhasil Terkirim!");
+                    })
+            });
+        });
+    </script>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const nama = urlParams.get('n') || '';
+        const pronoun = urlParams.get('p') || 'Bapak/Ibu/Saudara/i';
+        const namaContianer = document.querySelector('.hero h4 span');
+        namaContianer.innerText = `${pronoun} ${nama},`.replace(/ ,$/, ',');
+
+        document.querySelector('#nama').value = nama;
+    </script>
+
+    <script>
+        // Enhanced Fade In Animation
+        const fadeInElements = document.querySelectorAll('.fade-in');
+
+        const fadeInObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        fadeInElements.forEach(el => {
+            fadeInObserver.observe(el);
+        });
+
+        // Scroll Progress Indicator
+        window.addEventListener('scroll', () => {
+            const scrollProgress = document.querySelector('.scroll-progress');
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrollPercent = (scrollTop / scrollHeight) * 100;
+            
+            scrollProgress.style.width = scrollPercent + '%';
+        });
+
+        // Navigation Active States
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.mynavbar');
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            // Add scrolled class to navbar
+            if (scrollTop > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            // Update active navigation links
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollTop >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(function() {
+                alert("Copied to clipboard!");
+            }, function(err) {
+                alert("Could not copy text: ", err);
+            });
+        }
+    </script>
+</body>
+
+</html>
